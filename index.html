@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Splash Labs: agencia de producción y distribución de contenido digital. Entendemos audiencias y entregamos postproducción de alto nivel, rápido.">
+<meta name="theme-color" content="#0B0B0D">
+<title>Splash Labs · Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fondo:#0B0B0D;
+    --fondo-2:#131316;
+    --fondo-3:#1A1A1F;
+    --linea:#26262B;
+    --tx:#F4F1EA;
+    --tx-2:#A8A49B;
+    --tx-3:#6E6B64;
+    --azul:#3D6BFF;
+    --azul-2:#7A97FF;
+    --naranja:#FF6A3D;
+    --hueso:#F4F1EA;
+    --tinta:#0B0B0D;
+    --display:'Bricolage Grotesque',system-ui,sans-serif;
+    --serif:'Instrument Serif',Georgia,serif;
+    --texto:'Inter Tight',system-ui,sans-serif;
+    --max:1200px;
+    --r:16px;
+    --pad:clamp(20px,4vw,40px);
+    --sec:clamp(84px,11vw,160px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{
+    background:var(--fondo);color:var(--tx);
+    font-family:var(--texto);font-size:17px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  ::selection{background:var(--azul);color:#fff}
+  img,video{display:block;max-width:100%}
+  a{color:inherit}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--azul-2);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+  section{padding:var(--sec) 0;position:relative}
+
+  /* ---------- tipografía ---------- */
+  h1,h2,h3,h4{font-family:var(--display);font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+  h1{font-size:clamp(50px,9vw,128px);letter-spacing:-.05em;line-height:.9}
+  h2{font-size:clamp(36px,5.6vw,76px);letter-spacing:-.04em;line-height:.96}
+  h3{font-size:clamp(24px,2.6vw,34px);line-height:1.05}
+  h4{font-size:20px;letter-spacing:-.02em;line-height:1.15}
+  h1 i,h2 i,h3 i{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em}
+  p{color:var(--tx-2);max-width:62ch}
+  .lead{font-size:clamp(18px,1.7vw,22px);line-height:1.5;color:var(--tx)}
+  .eyebrow{
+    font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--tx-3);display:flex;align-items:center;gap:12px;margin-bottom:26px;
+  }
+  .eyebrow::before{content:"";width:28px;height:1.5px;background:var(--azul)}
+  .eyebrow b{color:var(--azul-2);font-weight:600}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:fixed;inset:0 0 auto 0;z-index:50;height:64px;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0 var(--pad);
+    background:rgba(11,11,13,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .marca{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:center;gap:10px}
+  .marca span{width:11px;height:11px;border-radius:50%;background:var(--azul);box-shadow:0 0 0 4px rgba(61,107,255,.22)}
+  nav ul{list-style:none;display:flex;gap:28px;align-items:center}
+  nav li a{font-size:14.5px;font-weight:500;color:var(--tx-2);text-decoration:none;transition:color .2s}
+  nav li a:hover{color:var(--tx)}
+  nav li a.cta{color:var(--tx);border:1px solid var(--linea);padding:8px 16px;border-radius:99px}
+  nav li a.cta:hover{border-color:var(--azul);background:var(--azul)}
+  @media (max-width:820px){nav li:not(:last-child){display:none}}
+
+  /* ---------- botones ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-weight:600;font-size:16px;text-decoration:none;
+    padding:15px 24px;border-radius:99px;border:1px solid var(--linea);
+    transition:transform .2s,background .2s,border-color .2s;
+  }
+  .btn:hover{transform:translateY(-2px);border-color:var(--tx-3)}
+  .btn.primario{background:var(--azul);border-color:var(--azul);color:#fff}
+  .btn.primario:hover{background:#2f5cf0;border-color:#2f5cf0}
+  .btn svg{width:18px;height:18px;flex:none}
+
+  /* ---------- hero ---------- */
+  .hero{padding:0;min-height:min(100svh,960px);display:flex;align-items:center;overflow:hidden}
+  .hero .wrap{width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+  .hero-txt{padding:120px 0 80px}
+  .hero-sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;color:var(--tx-2);max-width:48ch;margin:30px 0 36px}
+  .hero-sub strong{color:var(--tx);font-weight:500}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .muro{
+    height:min(100svh,960px);display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 16%,#000 82%,transparent 100%);
+            mask-image:linear-gradient(to bottom,transparent 0,#000 16%,#000 82%,transparent 100%);
+    transform:rotate(4deg) scale(1.08);transform-origin:center;
+  }
+  .muro .col{display:flex;flex-direction:column;gap:12px;animation:deriva 16s ease-in-out infinite alternate}
+  .muro .col:nth-child(2){animation-duration:20s;animation-direction:alternate-reverse;margin-top:-90px}
+  .muro .col:nth-child(3){animation-duration:18s;margin-top:-30px}
+  .muro .t{aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:var(--fondo-2);flex:none}
+  .muro .t>*{width:100%;height:100%;object-fit:cover}
+  @keyframes deriva{from{transform:translateY(-10px)}to{transform:translateY(-70px)}}
+  @media (max-width:900px){
+    .hero{min-height:0;display:block}
+    .hero .wrap{grid-template-columns:1fr;gap:0}
+    .hero-txt{padding:118px 0 44px}
+    .muro{height:300px;transform:rotate(-3deg) scale(1.06);margin:0 calc(var(--pad) * -1)}
+    .muro .col:nth-child(2){margin-top:-150px}
+    .muro .col:nth-child(3){margin-top:-70px}
+  }
+
+  /* ---------- cifras ---------- */
+  .cifras{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:0}
+  .cifras .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .cifra{padding:clamp(28px,4vw,48px) clamp(16px,3vw,40px);border-left:1px solid var(--linea)}
+  .cifra:first-child{border-left:0;padding-left:0}
+  .cifra b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(38px,5vw,68px);letter-spacing:-.045em;line-height:1}
+  .cifra span{display:block;margin-top:12px;color:var(--tx-2);font-size:15.5px;line-height:1.45;max-width:30ch}
+  @media (max-width:760px){
+    .cifras .wrap{grid-template-columns:1fr}
+    .cifra{border-left:0;border-top:1px solid var(--linea);padding-left:0;padding-right:0}
+    .cifra:first-child{border-top:0}
+  }
+
+  /* ---------- qué hacemos ---------- */
+  .cab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(40px,6vw,72px)}
+  .cab p{justify-self:end}
+  @media (max-width:860px){.cab{grid-template-columns:1fr;align-items:start}.cab p{justify-self:start}}
+  .publicos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .publico{
+    background:var(--fondo-2);border:1px solid var(--linea);border-radius:var(--r);
+    padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:14px;min-height:300px;
+  }
+  .publico .n{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--tx-3)}
+  .publico h3{margin-top:auto}
+  .publico p{font-size:16px}
+  .publico .mide{font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding-top:14px;border-top:1px solid var(--linea);color:var(--tx-3)}
+  .publico .mide em{font-style:normal;color:var(--k,var(--azul-2))}
+  .publico.vt{--k:var(--naranja)}
+  .publico.wl{--k:var(--tx)}
+  @media (max-width:860px){.publicos{grid-template-columns:1fr}.publico{min-height:0}.publico h3{margin-top:8px}}
+  .servicios{margin-top:clamp(36px,5vw,56px);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .servicios b{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tx-3);font-weight:600;margin-right:10px}
+  .chip{font-size:14.5px;font-weight:500;padding:8px 15px;border-radius:99px;border:1px solid var(--linea);color:var(--tx)}
+
+  /* ---------- nuestro fuerte (sección clara) ---------- */
+  .claro{background:var(--hueso);color:var(--tinta)}
+  .claro p{color:rgba(11,11,13,.68)}
+  .claro .lead{color:var(--tinta)}
+  .claro .eyebrow{color:rgba(11,11,13,.5)}
+  .fuertes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:clamp(40px,6vw,72px)}
+  .fuerte{border-radius:var(--r);padding:clamp(26px,3.2vw,44px);display:flex;flex-direction:column;gap:18px}
+  .fuerte.a{background:var(--tinta);color:var(--tx)}
+  .fuerte.a p{color:var(--tx-2)}
+  .fuerte.b{background:var(--azul);color:#fff}
+  .fuerte.b p{color:rgba(255,255,255,.84)}
+  .fuerte .n{font-family:var(--serif);font-style:italic;font-size:24px;opacity:.6}
+  .fuerte h3{font-size:clamp(28px,3.4vw,46px);letter-spacing:-.04em}
+  .fuerte ul{list-style:none;margin-top:auto;padding-top:18px;display:grid;gap:0}
+  .fuerte li{padding:13px 0;border-top:1px solid rgba(255,255,255,.16);font-size:15.5px;line-height:1.4;display:flex;gap:12px}
+  .fuerte li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:currentColor;margin-top:.5em;opacity:.8}
+  @media (max-width:860px){.fuertes{grid-template-columns:1fr}}
+
+  .juntas{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,6vw,90px);align-items:center;margin-top:clamp(64px,9vw,130px)}
+  .juntas h3{font-size:clamp(30px,4vw,54px);letter-spacing:-.04em;margin-bottom:20px}
+  .juntas p+p{margin-top:14px}
+  @media (max-width:860px){.juntas{grid-template-columns:1fr}}
+  .plano-caja{padding:0 0 34px 34px;position:relative}
+  .plano{position:relative;aspect-ratio:5/4;border-left:1.5px solid var(--tinta);border-bottom:1.5px solid var(--tinta)}
+  .plano svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .eje{position:absolute;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(11,11,13,.55);white-space:nowrap}
+  .eje.x{right:0;bottom:4px}
+  .eje.y{left:4px;top:0;transform-origin:left top;transform:rotate(-90deg) translateX(-100%)}
+  .zona{position:absolute;right:0;top:0;width:40%;height:42%;border:1.5px dashed var(--azul);border-radius:0 0 0 14px;border-top:0;border-right:0;background:rgba(61,107,255,.08)}
+  .zona small{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--azul)}
+  .pt{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--tinta);transform:translate(-50%,-50%)}
+  .pt span{position:absolute;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:14px;font-weight:500;line-height:1.2;color:rgba(11,11,13,.75)}
+  .pt.der span{left:20px}
+  .pt.izq span{right:20px;text-align:right}
+  .pt.arr span{top:auto;bottom:18px;left:50%;transform:translateX(-50%);text-align:center}
+  .pt.splash{width:18px;height:18px;background:var(--azul)}
+  .pt.splash::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1.5px solid var(--azul);animation:pulso 2.2s ease-out infinite}
+  .pt.splash span{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.03em;color:var(--tinta);top:auto;bottom:-34px;right:-8px;transform:none}
+  @keyframes pulso{from{transform:scale(.6);opacity:1}to{transform:scale(1.9);opacity:0}}
+  @media (max-width:520px){.pt span{font-size:12.5px}.zona small{display:none}}
+
+  /* ---------- diferencia ---------- */
+  .tinte{background:var(--fondo-2)}
+  .versus{margin-top:clamp(40px,6vw,72px);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden}
+  .fila{display:grid;grid-template-columns:.7fr 1fr 1.15fr}
+  .fila>div{padding:20px clamp(16px,2.4vw,30px);border-top:1px solid var(--linea);font-size:16px;line-height:1.45}
+  .fila:first-child>div{border-top:0}
+  .fila>div:nth-child(1){color:var(--tx-3);font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding-top:24px}
+  .fila>div:nth-child(2){color:var(--tx-2);border-left:1px solid var(--linea)}
+  .fila>div:nth-child(3){background:var(--fondo-3);color:var(--tx);border-left:1px solid var(--linea)}
+  .fila.cabeza>div{font-family:var(--display);font-weight:800;font-size:clamp(17px,1.8vw,22px);letter-spacing:-.02em;text-transform:none;color:var(--tx-2);padding-top:20px}
+  .fila.cabeza>div:nth-child(3){color:var(--tx);display:flex;align-items:center;gap:10px}
+  .fila.cabeza>div:nth-child(3)::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--azul)}
+  @media (max-width:760px){
+    .fila{grid-template-columns:1fr 1fr}
+    .fila>div:nth-child(1){grid-column:1/-1;padding-bottom:0;border-bottom:0}
+    .fila>div:nth-child(2),.fila>div:nth-child(3){border-top:0;font-size:15px}
+    .fila>div:nth-child(2){border-left:0}
+    .fila.cabeza>div:nth-child(1){display:none}
+    .fila.cabeza>div{border-top:0}
+  }
+  .difs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(48px,7vw,90px)}
+  .dif .n{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--azul-2);margin-bottom:14px}
+  .dif h4{margin-bottom:10px}
+  .dif p{font-size:16px}
+  @media (max-width:860px){.difs{grid-template-columns:1fr}}
+
+  /* ---------- trabajo ---------- */
+  .nombres{display:flex;flex-wrap:wrap;gap:6px 0;margin:clamp(30px,5vw,56px) 0 clamp(56px,8vw,100px);font-family:var(--display);font-weight:800;font-size:clamp(26px,4.4vw,58px);letter-spacing:-.04em;line-height:1.08}
+  .nombres span{white-space:nowrap}
+  .nombres span:not(:last-child)::after{content:"/";font-weight:400;color:var(--azul);margin:0 .32em}
+  .sub-cab{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--linea);margin-bottom:26px}
+  .sub-cab h3 small{font-family:var(--texto);font-weight:500;font-size:15px;letter-spacing:0;color:var(--tx-3);margin-left:12px}
+  .sub-cab p{font-size:15px;color:var(--tx-3)}
+
+  .obras{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .obra{position:relative;display:block;width:100%;border-radius:var(--r);overflow:hidden;background:var(--fondo-2);text-align:left;isolation:isolate}
+  .obra.h{grid-column:span 2;aspect-ratio:16/9}
+  .obra.v{aspect-ratio:9/16}
+  .obra video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+  .obra:hover video{transform:scale(1.04)}
+  .obra::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,11,13,.86) 0,rgba(11,11,13,0) 46%);z-index:1}
+  .obra .rot{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+  .obra .rot b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(18px,1.8vw,24px);letter-spacing:-.03em;line-height:1.05}
+  .obra .rot small{display:block;font-size:13.5px;color:rgba(244,241,234,.72);margin-top:4px}
+  .obra .ver{flex:none;width:42px;height:42px;border-radius:50%;background:var(--tx);color:var(--tinta);display:grid;place-items:center;transition:background .2s,color .2s,transform .2s}
+  .obra:hover .ver{background:var(--azul);color:#fff;transform:scale(1.08)}
+  .obra .ver svg{width:16px;height:16px;margin-left:2px}
+  @media (max-width:860px){
+    .obras{grid-template-columns:repeat(2,1fr);gap:10px}
+    .obra .rot{left:12px;right:12px;bottom:12px}
+    .obra.v .ver{display:none}
+  }
+  .nota-wl{margin-top:22px;font-size:14.5px;color:var(--tx-3);max-width:74ch}
+
+  .caso{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(72px,10vw,130px)}
+  .caso .tipo{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--k);margin-bottom:20px}
+  .caso .tipo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--k)}
+  .caso.vistas{--k:var(--azul-2)}
+  .caso.ventas{--k:var(--naranja)}
+  .caso h3{font-size:clamp(30px,4vw,54px);letter-spacing:-.04em;margin-bottom:20px}
+  .caso p+p{margin-top:14px}
+  .caso strong{color:var(--tx);font-weight:500}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px;border-top:1px solid var(--linea)}
+  .kpi{padding:20px 14px 0 0}
+  .kpi b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(26px,3vw,40px);letter-spacing:-.04em;line-height:1;color:var(--k)}
+  .kpi span{display:block;margin-top:8px;font-size:14px;line-height:1.35;color:var(--tx-2)}
+  .fuente{margin-top:18px;font-size:13px;color:var(--tx-3)}
+  .piezas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .pieza .marco{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--fondo-2)}
+  .pieza video{width:100%;height:100%;object-fit:cover}
+  .pieza b{display:block;margin-top:12px;font-family:var(--display);font-weight:800;font-size:16px;letter-spacing:-.02em;line-height:1.2}
+  .pieza small{display:block;font-size:13.5px;line-height:1.35;color:var(--tx-3);margin-top:3px}
+  @media (max-width:860px){
+    .caso{grid-template-columns:1fr}
+    .caso.inv .piezas{order:2}
+    .piezas{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 8px;scrollbar-width:none}
+    .piezas::-webkit-scrollbar{display:none}
+    .pieza{scroll-snap-align:center}
+  }
+  @media (min-width:861px){.caso.inv .piezas{order:-1}}
+
+  .tambien{margin-top:clamp(72px,10vw,130px)}
+  .lista{border-top:1px solid var(--linea)}
+  .lista div{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--linea);align-items:baseline}
+  .lista b{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.03em}
+  .lista span{font-size:15.5px;color:var(--tx-2)}
+  .lista span:nth-child(2){color:var(--tx-3)}
+  @media (max-width:700px){.lista div{grid-template-columns:1fr;gap:2px}}
+
+  /* ---------- contacto ---------- */
+  .cierre{text-align:center;padding:clamp(100px,14vw,200px) 0;overflow:hidden}
+  .cierre::before{content:"";position:absolute;left:50%;top:50%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(61,107,255,.22),transparent);pointer-events:none}
+  .cierre .wrap{position:relative}
+  .cierre .eyebrow{justify-content:center}
+  .cierre h2{font-size:clamp(46px,9vw,128px);letter-spacing:-.05em;line-height:.9}
+  .cierre p{margin:28px auto 36px;font-size:clamp(18px,1.6vw,21px);color:var(--tx-2);max-width:46ch}
+  .cierre .hero-cta{justify-content:center}
+  footer{border-top:1px solid var(--linea);padding:28px 0;font-size:14px;color:var(--tx-3)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  /* ---------- visor ---------- */
+  .visor{position:fixed;inset:0;z-index:100;background:rgba(6,6,8,.94);display:none;place-items:center;padding:20px}
+  .visor.abierto{display:grid}
+  .visor figure{display:flex;flex-direction:column;gap:14px;max-width:100%}
+  .visor video{border-radius:12px;background:#000;width:min(1180px,calc(100vw - 40px),calc(80svh * 16 / 9));aspect-ratio:16/9}
+  .visor video.vert{width:min(calc(100vw - 40px),calc(80svh * 9 / 16));aspect-ratio:9/16}
+  .visor figcaption{display:flex;justify-content:space-between;gap:16px;font-size:15px;color:var(--tx-2)}
+  .visor figcaption b{color:var(--tx);font-family:var(--display);font-weight:800;letter-spacing:-.02em}
+  .visor .cerrar{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:1px solid var(--linea);background:var(--fondo-2);display:grid;place-items:center;font-size:22px;line-height:1}
+  .visor .cerrar:hover{background:var(--azul);border-color:var(--azul)}
+
+  /* ---------- entrada ---------- */
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .rv{opacity:1;transform:none;transition:none}
+    .muro .col,.pt.splash::after{animation:none}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="marca" href="#top"><span></span>Splash Labs</a>
+  <ul>
+    <li><a href="#hacemos">Qué hacemos</a></li>
+    <li><a href="#fuerte">Nuestro fuerte</a></li>
+    <li><a href="#diferencia">La diferencia</a></li>
+    <li><a href="#trabajo">Trabajo</a></li>
+    <li><a class="cta" href="#contacto">Hablemos</a></li>
+  </ul>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-txt">
+      <div class="eyebrow">Producción y distribución de contenido digital</div>
+      <h1>Calidad<br>y rapidez.<br><i>A la vez.</i></h1>
+      <p class="hero-sub">
+        Somos Splash Labs, una agencia de contenido con base en Ecuador y clientes en varios países.
+        <strong>Entendemos cómo se mueven las audiencias en redes</strong> y tenemos una
+        <strong>postproducción de alto nivel que entrega rápido</strong>.
+      </p>
+      <div class="hero-cta">
+        <a class="btn primario" href="#trabajo">Ver el trabajo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+        <a class="btn" href="#contacto">Hablemos</a>
+      </div>
+    </div>
+    <div class="muro" aria-hidden="true">
+      <div class="col">
+        <div class="t"><video muted loop playsinline preload="none" poster="img/wl-cyrano.jpg" data-src="videos/wl-cyrano-p.mp4"></video></div>
+        <div class="t"><img src="img/lian-1.jpg" alt=""></div>
+        <div class="t"><img src="img/kesto-editado.jpg" alt=""></div>
+      </div>
+      <div class="col">
+        <div class="t"><img src="img/kesto-clipping.jpg" alt=""></div>
+        <div class="t"><video muted loop playsinline preload="none" poster="img/wl-schweppes.jpg" data-src="videos/wl-schweppes-p.mp4"></video></div>
+        <div class="t"><img src="img/lian-3.jpg" alt=""></div>
+      </div>
+      <div class="col">
+        <div class="t"><img src="img/wl-sanpatricio.jpg" alt=""></div>
+        <div class="t"><video muted loop playsinline preload="none" poster="img/wl-sanpatricio2.jpg" data-src="videos/wl-sanpatricio2-p.mp4"></video></div>
+        <div class="t"><img src="img/kesto-campana.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CIFRAS ============ -->
+<section class="cifras" aria-label="Resultados">
+  <div class="wrap">
+    <div class="cifra rv"><b>+1.000M</b><span>de vistas acumula el canal de un creador con el que trabajamos.</span></div>
+    <div class="cifra rv d1"><b>$5–6K</b><span>en ventas al mes para una marca personal con 1.600 seguidores.</span></div>
+    <div class="cifra rv d2"><b>5</b><span>marcas grandes con proyectos dirigidos por nuestro equipo.</span></div>
+  </div>
+</section>
+
+<!-- ============ QUÉ HACEMOS ============ -->
+<section id="hacemos">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <div class="eyebrow">01 · Qué hacemos</div>
+        <h2>Contenido que trabaja <i>para el negocio.</i></h2>
+      </div>
+      <p class="lead">Producimos y distribuimos contenido digital para tres tipos de clientes. A cada uno lo atendemos distinto, porque cada uno gana dinero de una forma distinta.</p>
+    </div>
+    <div class="publicos">
+      <article class="publico vt rv">
+        <div class="n">i.</div>
+        <h3>Marcas personales</h3>
+        <p>Personas que venden un producto o un servicio. Su contenido tiene que convertirse en clientes, no solo en likes.</p>
+        <div class="mide">Lo que medimos: <em>ventas</em></div>
+      </article>
+      <article class="publico rv d1">
+        <div class="n">ii.</div>
+        <h3>Creadores de contenido</h3>
+        <p>Personas cuyo negocio es la atención. Su contenido tiene que conseguir vistas: muchas, y de forma constante.</p>
+        <div class="mide">Lo que medimos: <em>vistas</em></div>
+      </article>
+      <article class="publico wl rv d2">
+        <div class="n">iii.</div>
+        <h3>Empresas y agencias</h3>
+        <p>Marcas, agencias y productoras que necesitan un equipo de producción detrás. También en white label: hacemos nosotros, entregan con su nombre.</p>
+        <div class="mide">Lo que medimos: <em>estándar de marca</em></div>
+      </article>
+    </div>
+    <div class="servicios rv">
+      <b>Servicios</b>
+      <span class="chip">Estrategia de contenido</span>
+      <span class="chip">Guiones y ángulos</span>
+      <span class="chip">Edición</span>
+      <span class="chip">Diseño</span>
+      <span class="chip">Motion graphics</span>
+      <span class="chip">3D y CGI / VFX</span>
+      <span class="chip">Clipping</span>
+      <span class="chip">Distribución</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NUESTRO FUERTE ============ -->
+<section id="fuerte" class="claro">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">02 · Nuestro fuerte</div>
+      <h2>Dos cosas que casi nunca <i>vienen juntas.</i></h2>
+    </div>
+    <div class="fuertes">
+      <article class="fuerte a rv">
+        <div class="n">Fuerte 01</div>
+        <h3>Entendemos el mercado digital y a las audiencias.</h3>
+        <p>Antes de abrir el editor sabemos a quién le habla la pieza, en qué plataforma vive y qué tiene que pasar después de que alguien la ve.</p>
+        <ul>
+          <li>Sabemos qué hace que una persona se quede en los primeros segundos, y qué la hace irse.</li>
+          <li>Trabajamos mercados que pocos conocen: clipping, marcas sin rostro, campañas con creadores.</li>
+          <li>Leemos la métrica que mueve el negocio de cada cliente, no la que se ve bien en un reporte.</li>
+        </ul>
+      </article>
+      <article class="fuerte b rv d1">
+        <div class="n">Fuerte 02</div>
+        <h3>Postproducción de alto nivel. Y rápida.</h3>
+        <p>Edición, diseño, motion graphics, 3D y CGI dentro del mismo equipo. El acabado que pide una marca grande, al ritmo que piden las redes.</p>
+        <ul>
+          <li>Piezas que resisten estar frente a marcas como Krispy Kreme, Coca-Cola o Multicines.</li>
+          <li>Ritmo de publicación semanal y diario para cuentas que viven de la constancia.</li>
+          <li>Todo se resuelve en casa: sin proveedores externos que alarguen cada entrega.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="juntas">
+      <div class="rv">
+        <h3>Lo normal es tener que <i>elegir una.</i></h3>
+        <p class="lead">Calidad y rapidez son las dos cosas que más se buscan hoy en contenido, y las más difíciles de encontrar en el mismo lugar.</p>
+        <p>Lo que sale rápido suele verse genérico. Lo que se ve cuidado suele llegar cuando la tendencia ya pasó. Nuestro trabajo está armado para no tener que escoger: un equipo que entiende el contenido antes de producirlo y una postproducción que no depende de nadie más.</p>
+      </div>
+      <div class="plano-caja rv d1" role="img" aria-label="Gráfico de calidad frente a rapidez. Lo habitual es quedar en una curva: cuidado pero lento, o rápido pero genérico. Splash Labs se ubica arriba a la derecha: alta calidad y alta rapidez.">
+        <div class="plano">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M7,14 C12,62 46,86 93,92" fill="none" stroke="#0B0B0D" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div class="zona"><small>Las dos a la vez</small></div>
+          <div class="pt der" style="left:9.6%;top:30%"><span>Cuidado,<br>pero lento</span></div>
+          <div class="pt arr" style="left:72%;top:87.2%"><span>Rápido,<br>pero genérico</span></div>
+          <div class="pt izq splash" style="left:82%;top:16%"><span>Splash Labs</span></div>
+        </div>
+        <div class="eje x" style="bottom:6px">Rapidez →</div>
+        <div class="eje y">Calidad →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFERENCIA ============ -->
+<section id="diferencia" class="tinte">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <div class="eyebrow">03 · En qué nos diferenciamos</div>
+        <h2>No vendemos paquetes. <i>Empezamos por el negocio.</i></h2>
+      </div>
+      <p class="lead">La primera pregunta no es cuántos posts al mes. Es cómo gana dinero el cliente. De esa respuesta sale todo lo que producimos.</p>
+    </div>
+
+    <div class="versus rv">
+      <div class="fila cabeza"><div></div><div>Una agencia típica</div><div>Splash Labs</div></div>
+      <div class="fila"><div>Punto de partida</div><div>El formato: reels, carruseles, historias.</div><div>Cómo gana dinero el cliente: con vistas o con ventas.</div></div>
+      <div class="fila"><div>La oferta</div><div>El mismo paquete mensual para todos.</div><div>Una mezcla de piezas diseñada para mover ese resultado.</div></div>
+      <div class="fila"><div>Producción</div><div>Repartida entre varios proveedores.</div><div>Estrategia, edición, diseño, motion y CGI en un solo equipo.</div></div>
+      <div class="fila"><div>Calidad y tiempo</div><div>Hay que elegir: rápido o bien hecho.</div><div>Acabado de marca grande con tiempos de redes.</div></div>
+      <div class="fila"><div>Lo que se reporta</div><div>Likes y seguidores.</div><div>Lo que paga: vistas, mensajes, ventas.</div></div>
+    </div>
+
+    <div class="difs">
+      <div class="dif rv">
+        <div class="n">i.</div>
+        <h4>Misma meta, distinta moneda</h4>
+        <p>Un creador cobra en vistas. Una marca personal cobra en ventas. Hacerle a uno el contenido del otro es la forma más común de no crecer.</p>
+      </div>
+      <div class="dif rv d1">
+        <div class="n">ii.</div>
+        <h4>La idea que se aprueba es la que se entrega</h4>
+        <p>Como todo pasa por el mismo equipo, el concepto no se diluye en el camino y los cambios no dependen de la agenda de un tercero.</p>
+      </div>
+      <div class="dif rv d2">
+        <div class="n">iii.</div>
+        <h4>El mismo estándar para todos</h4>
+        <p>El cuidado que le ponemos a una pieza para una marca global es el que recibe una marca personal que está empezando.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRABAJO ============ -->
+<section id="trabajo">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">04 · Con quiénes hemos trabajado</div>
+      <h2>Marcas, creadores <i>y marcas personales.</i></h2>
+    </div>
+    <div class="nombres rv">
+      <span>Krispy Kreme</span><span>Coca-Cola</span><span>Multicines</span><span>Cyrano</span><span>San Patricio</span><span>Kesto</span><span>LianTech</span><span>CT Gaming</span><span>CME</span>
+    </div>
+
+    <!-- Marcas -->
+    <div class="sub-cab rv">
+      <h3>Marcas <small>6 proyectos</small></h3>
+      <p>Toca cualquier pieza para verla completa, con sonido.</p>
+    </div>
+    <div class="obras">
+      <button class="obra h rv" data-full="videos/wl-krispykreme.mp4" data-titulo="Krispy Kreme" data-sub="Valores de marca · motion graphics">
+        <video muted loop playsinline preload="none" poster="img/wl-krispykreme.jpg" data-src="videos/wl-krispykreme-p.mp4"></video>
+        <div class="rot"><div><b>Krispy Kreme</b><small>Valores de marca · motion graphics</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra h rv d1" data-full="videos/wl-multicines.mp4" data-titulo="Multicines" data-sub="ScreenX · render 3D">
+        <video muted loop playsinline preload="none" poster="img/wl-multicines.jpg" data-src="videos/wl-multicines-p.mp4"></video>
+        <div class="rot"><div><b>Multicines</b><small>ScreenX · render 3D</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv" data-vertical data-full="videos/wl-schweppes.mp4" data-titulo="Coca-Cola · Schweppes" data-sub="Receta con producto">
+        <video muted loop playsinline preload="none" poster="img/wl-schweppes.jpg" data-src="videos/wl-schweppes-p.mp4"></video>
+        <div class="rot"><div><b>Coca-Cola · Schweppes</b><small>Receta con producto</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d1" data-vertical data-full="videos/wl-cyrano.mp4" data-titulo="Cyrano" data-sub="El sabor de Quito · animación">
+        <video muted loop playsinline preload="none" poster="img/wl-cyrano.jpg" data-src="videos/wl-cyrano-p.mp4"></video>
+        <div class="rot"><div><b>Cyrano</b><small>El sabor de Quito · animación</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d2" data-vertical data-full="videos/wl-sanpatricio.mp4" data-titulo="San Patricio" data-sub="Avance de obra">
+        <video muted loop playsinline preload="none" poster="img/wl-sanpatricio.jpg" data-src="videos/wl-sanpatricio-p.mp4"></video>
+        <div class="rot"><div><b>San Patricio</b><small>Avance de obra</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d3" data-vertical data-full="videos/wl-sanpatricio2.mp4" data-titulo="San Patricio" data-sub="Recorrido en render 3D">
+        <video muted loop playsinline preload="none" poster="img/wl-sanpatricio2.jpg" data-src="videos/wl-sanpatricio2-p.mp4"></video>
+        <div class="rot"><div><b>San Patricio</b><small>Recorrido en render 3D</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+    </div>
+    <p class="nota-wl rv">Parte de este trabajo se hizo en white label: junto a agencias, productoras y empresas que lo entregaron con su marca. La dirección y la producción de cada pieza fueron de nuestro equipo.</p>
+
+    <!-- Kesto -->
+    <div class="caso vistas">
+      <div class="rv">
+        <div class="tipo">Creador de contenido · moneda: vistas</div>
+        <h3>Kesto: que lo vea más gente, <i>todos los días.</i></h3>
+        <p class="lead">Kesto es creador de contenido gaming. Aquí no se vende un servicio: se trata de que su contenido llegue a la mayor cantidad de personas posible.</p>
+        <p>Combinamos tres tipos de pieza según lo que mueve su canal: <strong>clipping</strong> para volumen, <strong>contenido editado</strong> para retener y construir marca, y <strong>campañas</strong> para convertir ese tráfico en contratos con marcas.</p>
+        <div class="kpis">
+          <div class="kpi"><b>1,88M</b><span>suscriptores en YouTube</span></div>
+          <div class="kpi"><b>+1.005M</b><span>vistas totales en el canal</span></div>
+          <div class="kpi"><b>14,1M</b><span>vistas en 28 días</span></div>
+        </div>
+        <p class="fuente">Datos públicos de su canal de YouTube, septiembre de 2026.</p>
+      </div>
+      <div class="piezas rv d1">
+        <div class="pieza"><div class="marco"><video muted loop playsinline preload="none" poster="img/kesto-clipping.jpg" data-src="videos/kesto-clipping.mp4" aria-label="Clip vertical de una partida de Kesto"></video></div><b>Clipping</b><small>Volumen: los mejores momentos, listos para el feed vertical.</small></div>
+        <div class="pieza"><div class="marco"><video muted loop playsinline preload="none" poster="img/kesto-editado.jpg" data-src="videos/kesto-editado.mp4" aria-label="Video editado de Kesto"></video></div><b>Contenido editado</b><small>Retención: narrativa, gráficos y ritmo.</small></div>
+        <div class="pieza"><div class="marco"><video muted loop playsinline preload="none" poster="img/kesto-campana.jpg" data-src="videos/kesto-campana.mp4" aria-label="Pieza de campaña de Kesto con una marca"></video></div><b>Campaña</b><small>Monetización: una marca paga por llegar a su audiencia.</small></div>
+      </div>
+    </div>
+
+    <!-- Lian -->
+    <div class="caso ventas inv">
+      <div class="rv">
+        <div class="tipo">Marca personal · moneda: ventas</div>
+        <h3>LianTech: 1.634 seguidores, <i>$5–6K al mes.</i></h3>
+        <p class="lead">Lian ayuda a gamers a tener más FPS y estabilidad en Warzone optimizando su PC. Nunca muestra su cara: su identidad es un personaje. Y aun así vende.</p>
+        <p>El servicio no cambia; cambia el problema que tocamos en los primeros segundos. Probamos <strong>ángulos</strong>, vemos cuáles traen clientes y producimos más de los que ganan. La métrica que miramos son las personas que escriben y agendan.</p>
+        <div class="kpis">
+          <div class="kpi"><b>$5–6K</b><span>en ventas al mes generadas con contenido</span></div>
+          <div class="kpi"><b>1.634</b><span>seguidores: no hace falta ser famoso para vender</span></div>
+          <div class="kpi"><b>0</b><span>veces que aparece su cara en cámara</span></div>
+        </div>
+      </div>
+      <div class="piezas rv d1">
+        <div class="pieza"><div class="marco"><video muted loop playsinline preload="none" poster="img/lian-1.jpg" data-src="videos/lian-1.mp4" aria-label="Pieza de LianTech sobre eliminaciones en Warzone"></video></div><b>“Si en Warzone te eliminan…”</b><small>Abre con la frustración que el cliente ya siente.</small></div>
+        <div class="pieza"><div class="marco"><video muted loop playsinline preload="none" poster="img/lian-2.jpg" data-src="videos/lian-2.mp4" aria-label="Pieza de LianTech que abre con una pregunta"></video></div><b>“¿Sabes la diferencia…?”</b><small>Una pregunta como gancho para explicar el problema técnico.</small></div>
+        <div class="pieza"><div class="marco"><video muted loop playsinline preload="none" poster="img/lian-3.jpg" data-src="videos/lian-3.mp4" aria-label="Pieza de LianTech sobre input lag"></video></div><b>Input lag</b><small>Le pone nombre a lo que el jugador siente y no sabe explicar.</small></div>
+      </div>
+    </div>
+
+    <!-- También -->
+    <div class="tambien rv">
+      <div class="sub-cab"><h3>También trabajamos con</h3></div>
+      <div class="lista">
+        <div><b>CT Gaming</b><span>Organización de esports</span><span>Diseño y piezas para posicionar la marca en el sector gaming.</span></div>
+        <div><b>CME</b><span>Empresa</span><span>Proyectos de diseño de alta complejidad para marca y lanzamientos.</span></div>
+        <div><b>Adriana</b><span>Marca personal</span><span>Edición y diseño de su contenido semanal para Instagram, TikTok y YouTube.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="cierre tinte">
+  <div class="wrap rv">
+    <div class="eyebrow">05 · Contacto</div>
+    <h2>Bien hecho<br><i>y a tiempo.</i></h2>
+    <p>Si su marca, su canal o su agencia necesita contenido que se vea bien, llegue rápido y mueva un resultado, conversemos.</p>
+    <div class="hero-cta">
+      <a class="btn primario" href="https://wa.me/593984712418?text=Hola%2C%20vi%20el%20portafolio%20de%20Splash%20Labs%20y%20quiero%20conversar." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.600 7.440L3 20.500l1.600-5.100A8.500 8.500 0 1 1 21 11.500z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <a class="btn" href="#trabajo">Volver al trabajo</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Splash Labs · Producción y distribución de contenido digital · Ecuador</span>
+    <span>Portafolio 2026</span>
+  </div>
+</footer>
+
+<!-- ============ VISOR ============ -->
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Reproductor de video">
+  <button class="cerrar" aria-label="Cerrar">×</button>
+  <figure>
+    <video controls playsinline></video>
+    <figcaption><b></b><span></span></figcaption>
+  </figure>
+</div>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Entrada de bloques */
+  var rv = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    },{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ io.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* Videos en bucle: se cargan y reproducen solo cuando están en pantalla */
+  var bucles = document.querySelectorAll('video[data-src]');
+  if('IntersectionObserver' in window && !reduce){
+    var vo = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        var v = e.target;
+        if(e.isIntersecting){
+          if(!v.src){ v.src = v.dataset.src; }
+          var p = v.play(); if(p && p.catch){ p.catch(function(){}); }
+        } else if(!v.paused){ v.pause(); }
+      });
+    },{rootMargin:'120px 0px',threshold:.15});
+    bucles.forEach(function(v){ vo.observe(v); });
+  }
+
+  /* Visor de video completo */
+  var visor = document.getElementById('visor');
+  var vv = visor.querySelector('video');
+  var tit = visor.querySelector('figcaption b');
+  var sub = visor.querySelector('figcaption span');
+  var origen = null;
+  function abrir(b){
+    origen = b;
+    tit.textContent = b.dataset.titulo;
+    sub.textContent = b.dataset.sub;
+    vv.classList.toggle('vert', b.hasAttribute('data-vertical'));
+    vv.src = b.dataset.full;
+    visor.classList.add('abierto');
+    document.body.style.overflow = 'hidden';
+    var p = vv.play(); if(p && p.catch){ p.catch(function(){}); }
+    visor.querySelector('.cerrar').focus();
+  }
+  function cerrar(){
+    if(!visor.classList.contains('abierto')) return;
+    vv.pause(); vv.removeAttribute('src'); vv.load();
+    visor.classList.remove('abierto');
+    document.body.style.overflow = '';
+    if(origen){ origen.focus(); }
+  }
+  document.querySelectorAll('.obra').forEach(function(b){ b.addEventListener('click', function(){ abrir(b); }); });
+  visor.querySelector('.cerrar').addEventListener('click', cerrar);
+  visor.addEventListener('click', function(e){ if(e.target === visor){ cerrar(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ cerrar(); } });
+})();
+</script>
+</body>
+</html>
