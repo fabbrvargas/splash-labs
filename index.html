@@ -284,6 +284,18 @@
   .lista span:nth-child(2){color:var(--tx-3)}
   @media (max-width:700px){.lista div{grid-template-columns:1fr;gap:2px}}
 
+  /* ---------- grabación de ads ---------- */
+  .ads{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,90px);align-items:center}
+  .ads h2{margin-bottom:26px}
+  .ads-marca{font-family:var(--display);font-weight:800;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1.05;margin:36px 0 10px}
+  .ads-lista{list-style:none;margin-top:24px;border-bottom:1px solid rgba(11,11,13,.16)}
+  .ads-lista li{display:grid;grid-template-columns:118px 1fr;gap:16px;padding:16px 0;border-top:1px solid rgba(11,11,13,.16);font-size:15.5px;line-height:1.45}
+  .ads-lista b{font-weight:600}
+  .ads-lista span{color:rgba(11,11,13,.68)}
+  .ads-nota{grid-column:1/-1;font-size:14.5px}
+  .ads-videos{display:grid;grid-template-columns:1fr 1fr;gap:14px;color:var(--tx)}
+  @media (max-width:860px){.ads{grid-template-columns:1fr}.ads-videos{gap:10px}}
+
   /* ---------- contacto ---------- */
   .cierre{text-align:center;padding:clamp(100px,14vw,200px) 0;overflow:hidden}
   .cierre::before{content:"";position:absolute;left:50%;top:50%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(61,107,255,.22),transparent);pointer-events:none}
@@ -326,6 +338,7 @@
     <li><a href="#fuerte">Nuestro fuerte</a></li>
     <li><a href="#diferencia">La diferencia</a></li>
     <li><a href="#trabajo">Trabajo</a></li>
+    <li><a href="#ads">Ads</a></li>
     <li><a class="cta" href="#contacto">Hablemos</a></li>
   </ul>
 </nav>
@@ -352,10 +365,10 @@
       <div class="col">
         <div class="t"><video muted loop playsinline preload="none" poster="img/wl-cyrano.jpg" data-src="videos/wl-cyrano-p.mp4"></video></div>
         <div class="t"><video muted loop playsinline preload="none" poster="img/kesto-campana.jpg" data-src="videos/kesto-campana-p.mp4"></video></div>
-        <div class="t"><video muted loop playsinline preload="none" poster="img/kesto-clipping.jpg" data-src="videos/kesto-clipping-p.mp4"></video></div>
+        <div class="t"><video muted loop playsinline preload="none" poster="img/ctgaming.jpg" data-src="videos/ctgaming-p.mp4"></video></div>
       </div>
       <div class="col">
-        <div class="t"><video muted loop playsinline preload="none" poster="img/kesto-editado.jpg" data-src="videos/kesto-editado-p.mp4"></video></div>
+        <div class="t"><video muted loop playsinline preload="none" poster="img/kesto-clipping.jpg" data-src="videos/kesto-clipping-p.mp4"></video></div>
         <div class="t"><video muted loop playsinline preload="none" poster="img/wl-sanpatricio2.jpg" data-src="videos/wl-sanpatricio2-p.mp4"></video></div>
         <div class="t"><video muted loop playsinline preload="none" poster="img/wl-cyrano2.jpg" data-src="videos/wl-cyrano-p2.mp4"></video></div>
       </div>
@@ -411,6 +424,7 @@
       <b>Servicios</b>
       <span class="chip">Estrategia de contenido</span>
       <span class="chip">Guiones y ángulos</span>
+      <span class="chip">Grabación de ads</span>
       <span class="chip">Edición</span>
       <span class="chip">Diseño</span>
       <span class="chip">Motion graphics</span>
@@ -522,7 +536,7 @@
       <h2>Marcas, creadores <i>y marcas personales.</i></h2>
     </div>
     <div class="nombres rv">
-      <span>Krispy Kreme</span><span>Coca-Cola</span><span>Multicines</span><span>Cyrano</span><span>San Patricio</span><span>Kesto</span><span>LianTech</span><span>CT Gaming</span><span>CME</span>
+      <span>Krispy Kreme</span><span>Coca-Cola</span><span>Multicines</span><span>Cyrano</span><span>San Patricio</span><span>Hedgehog Brand</span><span>Kesto</span><span>LianTech</span><span>CT Gaming</span><span>CME</span>
     </div>
 
     <!-- Marcas -->
@@ -611,10 +625,40 @@
   </div>
 </section>
 
+<!-- ============ GRABACIÓN DE ADS ============ -->
+<section id="ads" class="claro">
+  <div class="wrap">
+    <div class="ads">
+      <div class="rv">
+        <div class="eyebrow">05 · Grabación de ads</div>
+        <h2>También <i>grabamos.</i></h2>
+        <p class="lead">Grabamos y editamos anuncios en vertical, pensados para pauta en redes: una persona, un producto y un solo mensaje por video.</p>
+        <div class="ads-marca">Hedgehog Brand</div>
+        <p>Dos productos de la marca, dos formas de mostrarlos. En ambos el producto se explica usándolo.</p>
+        <ul class="ads-lista">
+          <li><b>Demostración</b><span>La mochila se llena pieza por pieza y el texto en pantalla da los datos: capacidad, medidas, compresión.</span></li>
+          <li><b>A cámara</b><span>Una persona cuenta qué lleva en su bolso de entrenamiento, con planos de detalle y subtítulos.</span></li>
+        </ul>
+      </div>
+      <div class="ads-videos">
+        <button class="obra v rv" data-vertical data-full="videos/hgb-1.mp4" data-titulo="Hedgehog Brand" data-sub="Mochila Reset X">
+          <video muted loop playsinline preload="none" poster="img/hgb-1.jpg" data-src="videos/hgb-1-p.mp4"></video>
+          <div class="rot"><div><b>Mochila Reset X</b><small>Demostración · 0:50</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+        </button>
+        <button class="obra v rv d1" data-vertical data-full="videos/hgb-2.mp4" data-titulo="Hedgehog Brand" data-sub="Bolso de entrenamiento">
+          <video muted loop playsinline preload="none" poster="img/hgb-2.jpg" data-src="videos/hgb-2-p.mp4"></video>
+          <div class="rot"><div><b>Bolso de entrenamiento</b><small>A cámara · 1:13</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+        </button>
+        <p class="ads-nota">Toca un video para verlo completo, con sonido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACTO ============ -->
 <section id="contacto" class="cierre tinte">
   <div class="wrap rv">
-    <div class="eyebrow">05 · Contacto</div>
+    <div class="eyebrow">06 · Contacto</div>
     <h2>Bien hecho<br><i>y a tiempo.</i></h2>
     <p>Si su marca, su canal o su agencia necesita contenido que se vea bien, llegue rápido y mueva un resultado, conversemos.</p>
     <div class="hero-cta">
