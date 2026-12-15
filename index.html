@@ -284,15 +284,16 @@
   .lista span:nth-child(2){color:var(--tx-3)}
   @media (max-width:700px){.lista div{grid-template-columns:1fr;gap:2px}}
 
-  /* ---------- grabación de ads ---------- */
-  .ads{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,90px);align-items:center}
-  .ads h2{margin-bottom:26px}
-  .ads-marca{font-family:var(--display);font-weight:800;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1.05;margin:36px 0 10px}
+  /* ---------- producción de contenido ---------- */
+  .ads{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,90px);align-items:center;margin-top:clamp(72px,10vw,130px)}
+  .ads h3{font-size:clamp(30px,4vw,54px);letter-spacing:-.04em;margin-bottom:20px}
+  .claro .obra{color:var(--tx)}
+  .claro .sub-cab{border-color:rgba(11,11,13,.16)}
+  .claro .sub-cab h3 small,.claro .sub-cab p{color:rgba(11,11,13,.6)}
   .ads-lista{list-style:none;margin-top:24px;border-bottom:1px solid rgba(11,11,13,.16)}
   .ads-lista li{display:grid;grid-template-columns:118px 1fr;gap:16px;padding:16px 0;border-top:1px solid rgba(11,11,13,.16);font-size:15.5px;line-height:1.45}
   .ads-lista b{font-weight:600}
   .ads-lista span{color:rgba(11,11,13,.68)}
-  .ads-nota{grid-column:1/-1;font-size:14.5px}
   .ads-videos{display:grid;grid-template-columns:1fr 1fr;gap:14px;color:var(--tx)}
   @media (max-width:860px){.ads{grid-template-columns:1fr}.ads-videos{gap:10px}}
 
@@ -338,7 +339,7 @@
     <li><a href="#fuerte">Nuestro fuerte</a></li>
     <li><a href="#diferencia">La diferencia</a></li>
     <li><a href="#trabajo">Trabajo</a></li>
-    <li><a href="#ads">Ads</a></li>
+    <li><a href="#produccion">Producción</a></li>
     <li><a class="cta" href="#contacto">Hablemos</a></li>
   </ul>
 </nav>
@@ -424,7 +425,7 @@
       <b>Servicios</b>
       <span class="chip">Estrategia de contenido</span>
       <span class="chip">Guiones y ángulos</span>
-      <span class="chip">Grabación de ads</span>
+      <span class="chip">Producción de contenido</span>
       <span class="chip">Edición</span>
       <span class="chip">Diseño</span>
       <span class="chip">Motion graphics</span>
@@ -553,9 +554,9 @@
         <video muted loop playsinline preload="none" poster="img/wl-multicines.jpg" data-src="videos/wl-multicines-p.mp4"></video>
         <div class="rot"><div><b>Multicines</b><small>ScreenX · render 3D</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
       </button>
-      <button class="obra v rv" data-vertical data-full="videos/wl-schweppes.mp4" data-titulo="Coca-Cola · Schweppes" data-sub="Receta con producto">
-        <video muted loop playsinline preload="none" poster="img/wl-schweppes.jpg" data-src="videos/wl-schweppes-p.mp4"></video>
-        <div class="rot"><div><b>Coca-Cola · Schweppes</b><small>Receta con producto</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      <button class="obra v rv" data-vertical data-full="videos/ctgaming.mp4" data-titulo="CT Gaming" data-sub="Presentación de equipo · CGI">
+        <video muted loop playsinline preload="none" poster="img/ctgaming.jpg" data-src="videos/ctgaming-p.mp4"></video>
+        <div class="rot"><div><b>CT Gaming</b><small>Presentación de equipo · CGI</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
       </button>
       <button class="obra v rv d1" data-vertical data-full="videos/wl-cyrano.mp4" data-titulo="Cyrano" data-sub="El sabor de Quito · animación">
         <video muted loop playsinline preload="none" poster="img/wl-cyrano.jpg" data-src="videos/wl-cyrano-p.mp4"></video>
@@ -617,7 +618,6 @@
     <div class="tambien rv">
       <div class="sub-cab"><h3>También trabajamos con</h3></div>
       <div class="lista">
-        <div><b>CT Gaming</b><span>Organización de esports</span><span>Diseño y piezas para posicionar la marca en el sector gaming.</span></div>
         <div><b>CME</b><span>Empresa</span><span>Proyectos de diseño de alta complejidad para marca y lanzamientos.</span></div>
         <div><b>Adriana Rivera</b><span>Marca personal</span><span>Edición y diseño de su contenido semanal para Instagram, TikTok y YouTube.</span></div>
       </div>
@@ -625,16 +625,60 @@
   </div>
 </section>
 
-<!-- ============ GRABACIÓN DE ADS ============ -->
-<section id="ads" class="claro">
+<!-- ============ PRODUCCIÓN DE CONTENIDO ============ -->
+<section id="produccion" class="claro">
   <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <div class="eyebrow">05 · Producción de contenido</div>
+        <h2>Del rodaje <i>a la pieza final.</i></h2>
+      </div>
+      <p class="lead">Grabamos y editamos contenido para marcas: recetas, visitas a restaurantes, piezas a cámara, campañas y demostraciones de producto.</p>
+    </div>
+
+    <div class="sub-cab rv">
+      <h3>Coca-Cola <small>Coca-Cola y Schweppes</small></h3>
+      <p>Toca cualquier pieza para verla completa, con sonido.</p>
+    </div>
+    <div class="obras">
+      <button class="obra v rv" data-vertical data-full="videos/cc-cromos.mp4" data-titulo="Coca-Cola" data-sub="Cromos bajo la etiqueta">
+        <video muted loop playsinline preload="none" poster="img/cc-cromos.jpg" data-src="videos/cc-cromos-p.mp4"></video>
+        <div class="rot"><div><b>Cromos bajo la etiqueta</b><small>Coca-Cola · 0:36</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d1" data-vertical data-full="videos/cc-mocktails.mp4" data-titulo="Schweppes" data-sub="Tres mocktails">
+        <video muted loop playsinline preload="none" poster="img/cc-mocktails.jpg" data-src="videos/cc-mocktails-p.mp4"></video>
+        <div class="rot"><div><b>Tres mocktails</b><small>Schweppes · 0:41</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d2" data-vertical data-full="videos/cc-pausa.mp4" data-titulo="Schweppes" data-sub="Una pausa en casa">
+        <video muted loop playsinline preload="none" poster="img/cc-pausa.jpg" data-src="videos/cc-pausa-p.mp4"></video>
+        <div class="rot"><div><b>Una pausa en casa</b><small>Schweppes · 0:29</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d3" data-vertical data-full="videos/cc-restaurante.mp4" data-titulo="Schweppes" data-sub="Visita a un restaurante">
+        <video muted loop playsinline preload="none" poster="img/cc-restaurante.jpg" data-src="videos/cc-restaurante-p.mp4"></video>
+        <div class="rot"><div><b>Visita a un restaurante</b><small>Schweppes · 0:25</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv" data-vertical data-full="videos/cc-mesa.mp4" data-titulo="Schweppes" data-sub="En la mesa">
+        <video muted loop playsinline preload="none" poster="img/cc-mesa.jpg" data-src="videos/cc-mesa-p.mp4"></video>
+        <div class="rot"><div><b>En la mesa</b><small>Schweppes · 0:25</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d1" data-vertical data-full="videos/cc-receta.mp4" data-titulo="Schweppes" data-sub="Receta paso a paso">
+        <video muted loop playsinline preload="none" poster="img/cc-receta.jpg" data-src="videos/cc-receta-p.mp4"></video>
+        <div class="rot"><div><b>Receta paso a paso</b><small>Schweppes · 0:22</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d2" data-vertical data-full="videos/cc-amigas.mp4" data-titulo="Schweppes" data-sub="Mocktails entre dos">
+        <video muted loop playsinline preload="none" poster="img/cc-amigas.jpg" data-src="videos/cc-amigas-p.mp4"></video>
+        <div class="rot"><div><b>Mocktails entre dos</b><small>Schweppes · 1:08</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d3" data-vertical data-full="videos/wl-schweppes.mp4" data-titulo="Schweppes" data-sub="Receta con producto">
+        <video muted loop playsinline preload="none" poster="img/wl-schweppes.jpg" data-src="videos/wl-schweppes-p.mp4"></video>
+        <div class="rot"><div><b>Receta con producto</b><small>Schweppes · 0:27</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+    </div>
+
     <div class="ads">
       <div class="rv">
-        <div class="eyebrow">05 · Grabación de ads</div>
-        <h2>También <i>grabamos.</i></h2>
-        <p class="lead">Grabamos y editamos anuncios en vertical, pensados para pauta en redes: una persona, un producto y un solo mensaje por video.</p>
-        <div class="ads-marca">Hedgehog Brand</div>
-        <p>Dos productos de la marca, dos formas de mostrarlos. En ambos el producto se explica usándolo.</p>
+        <h3>Hedgehog Brand</h3>
+        <p class="lead">Dos productos de la marca, dos formas de mostrarlos. En ambos el producto se explica usándolo.</p>
         <ul class="ads-lista">
           <li><b>Demostración</b><span>La mochila se llena pieza por pieza y el texto en pantalla da los datos: capacidad, medidas, compresión.</span></li>
           <li><b>A cámara</b><span>Una persona cuenta qué lleva en su bolso de entrenamiento, con planos de detalle y subtítulos.</span></li>
@@ -649,7 +693,6 @@
           <video muted loop playsinline preload="none" poster="img/hgb-2.jpg" data-src="videos/hgb-2-p.mp4"></video>
           <div class="rot"><div><b>Bolso de entrenamiento</b><small>A cámara · 1:13</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
         </button>
-        <p class="ads-nota">Toca un video para verlo completo, con sonido.</p>
       </div>
     </div>
   </div>
