@@ -78,7 +78,7 @@
   nav li a:hover{color:var(--tx)}
   nav li a.cta{color:var(--tx);border:1px solid var(--linea);padding:8px 16px;border-radius:99px}
   nav li a.cta:hover{border-color:var(--azul);background:var(--azul)}
-  @media (max-width:820px){nav li:not(:last-child){display:none}}
+  @media (max-width:980px){nav li:not(:last-child){display:none}}
 
   /* ---------- botones ---------- */
   .btn{
@@ -297,6 +297,12 @@
   .ads-videos{display:grid;grid-template-columns:1fr 1fr;gap:14px;color:var(--tx)}
   @media (max-width:860px){.ads{grid-template-columns:1fr}.ads-videos{gap:10px}}
 
+  /* ---------- 3D / CGI ---------- */
+  /* 16:9 y 9:16 a la misma altura: anchos en proporción 256:81 */
+  .cgi{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:14px}
+  .cgi p{margin-top:18px;font-size:16px}
+  @media (max-width:860px){.cgi{grid-template-columns:1fr;gap:36px}.cgi-b .obra{max-width:300px}}
+
   /* ---------- contacto ---------- */
   .cierre{text-align:center;padding:clamp(100px,14vw,200px) 0;overflow:hidden}
   .cierre::before{content:"";position:absolute;left:50%;top:50%;width:min(900px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(61,107,255,.22),transparent);pointer-events:none}
@@ -340,6 +346,7 @@
     <li><a href="#diferencia">La diferencia</a></li>
     <li><a href="#trabajo">Trabajo</a></li>
     <li><a href="#produccion">Producción</a></li>
+    <li><a href="#cgi">3D / CGI</a></li>
     <li><a class="cta" href="#contacto">Hablemos</a></li>
   </ul>
 </nav>
@@ -542,7 +549,7 @@
 
     <!-- Marcas -->
     <div class="sub-cab rv">
-      <h3>Marcas <small>6 proyectos</small></h3>
+      <h3>Marcas <small>6 piezas</small></h3>
       <p>Toca cualquier pieza para verla completa, con sonido.</p>
     </div>
     <div class="obras">
@@ -553,10 +560,6 @@
       <button class="obra h rv d1" data-full="videos/wl-multicines.mp4" data-titulo="Multicines" data-sub="ScreenX · render 3D">
         <video muted loop playsinline preload="none" poster="img/wl-multicines.jpg" data-src="videos/wl-multicines-p.mp4"></video>
         <div class="rot"><div><b>Multicines</b><small>ScreenX · render 3D</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
-      </button>
-      <button class="obra v rv" data-vertical data-full="videos/ctgaming.mp4" data-titulo="CT Gaming" data-sub="Presentación de equipo · CGI">
-        <video muted loop playsinline preload="none" poster="img/ctgaming.jpg" data-src="videos/ctgaming-p.mp4"></video>
-        <div class="rot"><div><b>CT Gaming</b><small>Presentación de equipo · CGI</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
       </button>
       <button class="obra v rv d1" data-vertical data-full="videos/wl-cyrano.mp4" data-titulo="Cyrano" data-sub="El sabor de Quito · animación">
         <video muted loop playsinline preload="none" poster="img/wl-cyrano.jpg" data-src="videos/wl-cyrano-p.mp4"></video>
@@ -569,6 +572,10 @@
       <button class="obra v rv d3" data-vertical data-full="videos/wl-sanpatricio2.mp4" data-titulo="San Patricio" data-sub="Recorrido en render 3D">
         <video muted loop playsinline preload="none" poster="img/wl-sanpatricio2.jpg" data-src="videos/wl-sanpatricio2-p.mp4"></video>
         <div class="rot"><div><b>San Patricio</b><small>Recorrido en render 3D</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+      </button>
+      <button class="obra v rv d3" data-vertical data-full="videos/wl-sp-oficinas.mp4" data-titulo="San Patricio" data-sub="Recorrido de oficinas">
+        <video muted loop playsinline preload="none" poster="img/wl-sp-oficinas.jpg" data-src="videos/wl-sp-oficinas-p.mp4"></video>
+        <div class="rot"><div><b>San Patricio</b><small>Recorrido de oficinas</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
       </button>
     </div>
     <p class="nota-wl rv">Parte de este trabajo se hizo en white label: junto a agencias, productoras y empresas que lo entregaron con su marca. La dirección y la producción de cada pieza fueron de nuestro equipo.</p>
@@ -698,10 +705,39 @@
   </div>
 </section>
 
+<!-- ============ 3D / CGI ============ -->
+<section id="cgi">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <div class="eyebrow">06 · 3D y CGI</div>
+        <h2>Lo que no se puede grabar, <i>lo construimos.</i></h2>
+      </div>
+      <p class="lead">Modelamos, iluminamos y animamos en 3D: ropa, producto, personajes y escenarios que serían muy difíciles de llevar a un set.</p>
+    </div>
+    <div class="cgi">
+      <div class="cgi-a">
+        <button class="obra h rv" data-full="videos/movement.mp4" data-titulo="Movement" data-sub="Colección del Mundial · CGI · 0:46">
+          <video muted loop playsinline preload="none" poster="img/movement.jpg" data-src="videos/movement-p.mp4"></video>
+          <div class="rot"><div><b>Movement</b><small>Colección del Mundial · CGI · 0:46</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+        </button>
+        <p class="rv">Lanzamiento de la colección del Mundial 2026 de Movement, la marca de ropa de Kesto. Jugadores, cancha y camisetas en 3D, con las telas y los bordados en primer plano.</p>
+      </div>
+      <div class="cgi-b">
+        <button class="obra v rv d1" data-vertical data-full="videos/ctgaming.mp4" data-titulo="CT Gaming" data-sub="Presentación de equipo · 0:36">
+          <video muted loop playsinline preload="none" poster="img/ctgaming.jpg" data-src="videos/ctgaming-p.mp4"></video>
+          <div class="rot"><div><b>CT Gaming</b><small>Presentación de equipo · 0:36</small></div><span class="ver" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div>
+        </button>
+        <p class="rv d1">Presentación del equipo para la Esports World Cup 2026 en París.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACTO ============ -->
 <section id="contacto" class="cierre tinte">
   <div class="wrap rv">
-    <div class="eyebrow">06 · Contacto</div>
+    <div class="eyebrow">07 · Contacto</div>
     <h2>Bien hecho<br><i>y a tiempo.</i></h2>
     <p>Si su marca, su canal o su agencia necesita contenido que se vea bien, llegue rápido y mueva un resultado, conversemos.</p>
     <div class="hero-cta">
